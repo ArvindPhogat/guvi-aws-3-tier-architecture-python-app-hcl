@@ -6,7 +6,7 @@ app = Flask(__name__)
 DB_CONFIG = {
     'host':   'RDS-ENDPOINT',   # Replace after Step 8
     'user':   'admin',
-    'password': 'YourPassword123!',
+    'password': 'YourDatabase1!',
     'db':     'feedbackdb',
     'cursorclass': pymysql.cursors.DictCursor
 }
