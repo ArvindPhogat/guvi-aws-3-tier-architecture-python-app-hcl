@@ -51,6 +51,14 @@ Test the configuration for syntax errors:
 ```bash
 sudo nginx -t
 ```
+## Start services
+
+# Validate Nginx configuration syntax
+sudo nginx -t
+
+# Restart Nginx to apply reverse proxy changes
+sudo systemctl restart nginx
+sudo systemctl status nginx
 
 ### Expected Output
 
