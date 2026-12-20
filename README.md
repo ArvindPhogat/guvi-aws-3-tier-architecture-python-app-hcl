@@ -99,7 +99,7 @@ aws-3-tier-architecture-python-app/
 │   ├── vpc/
 │   ├── ec2/
 │   ├── rds/
-│   ├── load-balancer/
+│   ├── load-balancer-ASG/
 │   └── application/
 ├── application/
 │   ├── app.py
