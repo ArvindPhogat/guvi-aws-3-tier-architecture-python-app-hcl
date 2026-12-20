@@ -15,7 +15,7 @@ The foundation of the three-tier architecture is a custom Virtual Private Cloud 
 | **DNS Hostnames** | Enabled | Assigns public/private DNS hostnames to EC2 instances |
 
 ## 2. Subnet CIDR Allocation Plan
-The `10.0.0.0/16` CIDR block is segmented into six `/24` subnets (three per Availability Zone). Each `/24` subnet contains **256 total IPv4 addresses**, with **251 usable IP addresses** after accounting for the 5 IP addresses reserved by AWS in every subnet.
+The `10.0.0.0/16 or we can use /19` CIDR block is segmented into six `/24` subnets (three per Availability Zone). Each `/24` subnet contains **256 total IPv4 addresses**, with **251 usable IP addresses** after accounting for the 5 IP addresses reserved by AWS in every subnet.
 
 | Subnet Name | Subnet ID | Tier | Availability Zone | IPv4 CIDR | Usable IPs | Auto-Assign Public IP |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
